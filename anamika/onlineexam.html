@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<head>
+<title>Online Exam</title>
+</head>
+<body bgcolor="lightgreen">
+<center><h1>Online Exam</h1></center>
+<form name="exam" onsubmit="return submit1()">
+Enter your name:<input type="text" name="name"><br><br>
+Register No:<input type="text" name="reg">
+Date:<input type="date" name="date">
+<center><h3>QUESTIONS</h3>
+<h4>Attend all the questions</h4></center>
+
+1. What does HTML Stands for?
+<br><br>
+
+<input type="radio" name="q1" value="A">Hyper Text Markup Language
+<br>
+<input type="radio" name="q1" value="B">High Text Machine Language
+<br>
+<input type="radio" name="q1" value="c">Simple Markup Language
+<br><br>
+ 
+2.How many heading tags are available in HTML?
+<br><br>
+<input type="radio" name="q2" value="A">6
+<br>
+<input type="radio" name="q2" value="B">4
+<br>
+<input type="radio" name="q2" value="C">3
+<br><br>
+
+3.What is the difference between opening and closing tags?
+<br><br>
+<input type="radio" name ="q3" value="A">Both have slash
+<br>
+<input type="radio" name ="q3" value="B">Closing tags has a slash
+<br>
+<input type="radio" name ="q3" value="C"> There is no difference
+<br><br>
+4.Which tag is used to create a hyperlink?
+
+<br> <br>
+<input type="radio" name="q4" value="A">&lt;a&gt;
+<br>
+<input type="radio" name="q4" value="B">&lt;p&gt;
+<br>
+<input type="radio" name="q4" value="C"> &lt;b&gt;
+<br> <br>
+
+5. Which tags is use to insert an image?
+<br> <br>
+<input type="radio" name="q5" value="A">&lt;image&gt;
+<br>
+<input type="radio" name="q5" value="B">&lt;table&gt;
+<br>
+<input type="radio" name="q5" value="C">&l
+
+
+
+
+
+t;body&gt;
+<br> <br>
+<center>
+<input type="submit" value="Submit">
+
+<input type="reset" value="Reset">
+</center>
+</form>
+<script>
+function submit1()
+{
+if(document.exam.name.value=="" || document.exam.name.value==null)
+{
+alert("Name  can't be blank");
+return false;
+}
+if(document.exam.reg.value=="" || document.exam.reg.value==null)
+{
+alert("Enter register number");
+return false;
+}
+var m=0;
+if(document.exam.q1.value=="A")
+m=m+1;
+if(document.exam.q2.value=="A")
+m=m+1;
+if(document.exam.q3.value=="B")
+m=m+1;
+if(document.exam.q4.value=="A")
+m=m+1;
+if(document.exam.q5.value=="A")
+m=m+1;
+
+alert("Attending the exam.your is " +m+ " out of 5");
+return false;
+
+}
+</script>
+</body>
+</html>
+
+ 
+
+
